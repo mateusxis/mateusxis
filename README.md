@@ -1,37 +1,33 @@
-### Hi there 👋
+## Hi there 👋
 
-I'm Mateus Nascimento Barbosa, and I'm a Senior Software Engineer and I've been working in tech since 2017. I'm currently living in beautiful country Portugal.
+[![Linkedin](https://img.shields.io/badge/Linkedin-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mateus-barbosa-28208410a/)
+![GitHub followers](https://img.shields.io/github/followers/mateusxis?style=flat&logo=github)
+![GitHub User's stars](https://img.shields.io/github/stars/mateusxis?style=flat&logo=github)
 
-[![Linkedin: mateus](https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/mateus-barbosa-28208410a/)](https://www.linkedin.com/in/mateus-barbosa-28208410a/)
+I'm **Mateus Nascimento Barbosa**, a Senior Software Engineer and Tech Teacher working in tech since 2017. I'm passionate about building reliable software, sharing knowledge and helping people grow in their careers. Currently living in beautiful Portugal 🇵🇹.
+
+![Contributions 3D](./profile-3d-contrib/profile-night-rainbow.svg)
+
+| [![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mateusxis&theme=dracula&utcOffset=0)](https://github.com/vn7n24fzkq/github-profile-summary-cards) | [![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mateusxis&theme=dracula)](https://github.com/vn7n24fzkq/github-profile-summary-cards) |
+| ----------- | ----------- |
 
 ## ⚡ Technologies
 
-These are some of the technologies and tools that I work with:
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,html,css,sass,bootstrap,react,angular,go,java,mongodb,mysql,docker,gcp,git,github,bitbucket,vscode" />
+  </a>
+</p>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-339933?style=flat-square&logo=node-dot-js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![Sass](https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript)
-![ReactJs](https://img.shields.io/badge/-ReactJs-gray?style=flat-square&logo=react)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular)
-![Microsoft SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![BitBucket](https://img.shields.io/badge/-BitBucket-darkblue?style=flat-square&logo=bitbucket)
-![JIRA](https://img.shields.io/badge/-JIRA-0052CC?style=flat-square&logo=jira)
-![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+## 📑 Certifications
 
-![Qoda GitHub Stats](https://github-readme-stats.vercel.app/api?username=mateusxis&show_icons=true) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mateusxis&show_icons=true)
+<p align="center">
+  <img src="./public/information-security.png" alt="EXIN Information Security Foundation based on ISO/IEC 27001" width="150"/>
+  <img src="./public/data-lgpd.png" alt="EXIN Privacy and Data Protection Essentials based on LGPD" width="150"/>
+</p>
 
-## 📑 Certification
-These are some certifications that I am qualified for
-<br>
-<img src="./public/information-security.png" alt="EXIN Information Security Foundation based on ISO/IEC 27001" width="150"/>
-<img src="./public/data-lgpd.png" alt="EXIN Privacy and Data Protection Essentials based on LGPD" width="150"/>
+##
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mateusxis&row=1&column=6&theme=dracula&margin-w=15&margin-h=15"/>
+</div>
